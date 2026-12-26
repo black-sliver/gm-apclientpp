@@ -14,6 +14,6 @@ jobs:
       - name: Checkout code
         uses: actions/checkout@v7.0.1
         with:
-          submodules: recursive
+          persist-credentials: false
 
       - uses: codespell-project/actions-codespell@e3258cca84ce02b0bb36a3d41f2c18f719a0cc1a  # v2.4.3

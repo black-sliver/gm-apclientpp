@@ -23,6 +23,7 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
+          persist-credentials: false
 
       - name: Build
         run: ./build-posix.sh
@@ -44,6 +45,7 @@ jobs:
         uses: actions/checkout@v7.0.1
         with:
           submodules: recursive
+          persist-credentials: false
       - name: Patch project (no zlib, no ssl)
         shell: bash
         run: |
