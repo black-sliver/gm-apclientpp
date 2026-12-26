@@ -80,7 +80,7 @@ jobs:
         uses: ilammy/setup-nasm@72793074d3c8cdda771dba85f6deafe00623038b  # v1.5.2
 
       - name: Install Perl
-        uses: shogo82148/actions-setup-perl@v1.44.2  # immutable release
+        uses: shogo82148/actions-setup-perl@v1.44.6  # immutable release
 
       - name: Build OpenSSL
         env:
