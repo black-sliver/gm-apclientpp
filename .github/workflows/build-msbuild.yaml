@@ -129,7 +129,7 @@ jobs:
             gm-apclientpp-${{matrix.platform}}.zip
 
       - name: Store
-        uses: actions/upload-artifact@v7.0.1
+        uses: actions/upload-artifact@v7.0.2
         with:
           path: gm-apclientpp-${{matrix.platform}}.zip
           archive: false
