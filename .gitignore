@@ -6,3 +6,6 @@
 *.so
 build/
 dist/
+
+# IDE files
+.idea/
